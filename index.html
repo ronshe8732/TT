@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizador de Documento</title>
+    <style>
+        /* Estilos básicos para centralizar e ocupar a tela */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; /* Ocupa pelo menos 100% da altura da viewport */
+            margin: 0;
+            background-color: #f0f0f0; /* Cor de fundo suave */
+            flex-direction: column;
+        }
+
+        /* Estilo para garantir que o iframe seja responsivo e centralizado */
+        .container {
+            /* Define uma largura máxima para o contêiner */
+            max-width: 90%; 
+            /* Se o iframe tem 402px, essa largura garante que ele caiba */
+            width: 450px; 
+            text-align: center;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Opcional: Estiliza o iframe */
+        iframe {
+            border: 1px solid #ccc; /* Borda leve para destacar */
+            border-radius: 4px;
+            width: 100%; /* Faz o iframe ocupar a largura total do container */
+            max-width: 402px; /* Limita à largura original se o container for maior */
+            height: 346px; /* Mantém a altura original */
+        }
+
+        h1 {
+            color: #333;
+            font-family: Arial, sans-serif;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Meu Documento Compartilhado</h1>
+        <iframe width="402" height="346" frameborder="0" scrolling="no" src="https://grendenecombr-my.sharepoint.com/personal/ronan_rodrigues_grendene_com_br/_layouts/15/Doc.aspx?sourcedoc={7c152999-dbea-4e74-9881-2be3b64ccc7f}&action=embedview&wdAllowInteractivity=False&wdHideGridlines=True&wdHideHeaders=True&wdDownloadButton=True&wdInConfigurator=True&wdInConfigurator=True"></iframe>
+    </div>
+</body>
+</html>
